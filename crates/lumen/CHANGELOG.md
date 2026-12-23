@@ -7,6 +7,41 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.13](https://github.com/lucid-softworks/lumen/compare/v0.1.12...v0.1.13) - 2026-12-23
+
+### Added
+
+- *(engine)* implement Iterator.prototype.join ([#1022](https://github.com/lucid-softworks/lumen/pull/1022))
+- *(engine)* implement Iterator.prototype.includes ([#1018](https://github.com/lucid-softworks/lumen/pull/1018))
+- *(engine)* implement Iterator.prototype.windows ([#1017](https://github.com/lucid-softworks/lumen/pull/1017))
+- *(engine)* implement Iterator.prototype.chunks ([#1012](https://github.com/lucid-softworks/lumen/pull/1012))
+
+### Fixed
+
+- *(engine)* preserve matching promise identity in Promise.try ([#1029](https://github.com/lucid-softworks/lumen/pull/1029))
+- *(engine)* reject unsafe finite limits in Iterator take and drop ([#1028](https://github.com/lucid-softworks/lumen/pull/1028))
+- *(engine)* skip value getters for results discarded by Iterator.prototype.drop ([#1027](https://github.com/lucid-softworks/lumen/pull/1027))
+- *(engine)* use the shared iterator helper prototype for Iterator.concat ([#1025](https://github.com/lucid-softworks/lumen/pull/1025))
+- *(engine)* return zero for detached or out-of-bounds DataView metadata ([#1024](https://github.com/lucid-softworks/lumen/pull/1024))
+- *(engine)* report RangeError for Atomics indices lost during resize ([#1023](https://github.com/lucid-softworks/lumen/pull/1023))
+- *(engine)* propagate errors from resolved bindings in typeof ([#1021](https://github.com/lucid-softworks/lumen/pull/1021))
+- *(engine)* throw before converting the key in delete null[key] ([#1020](https://github.com/lucid-softworks/lumen/pull/1020))
+- *(parser)* reject anonymous class declarations ([#1019](https://github.com/lucid-softworks/lumen/pull/1019))
+- *(workspace)* restore formatting and strict Clippy checks on Rust 1.99.1 ([#1013](https://github.com/lucid-softworks/lumen/pull/1013))
+- *(engine)* reject dynamic imports of members of errored cycles ([#1008](https://github.com/lucid-softworks/lumen/pull/1008))
+- *(intl)* drop Greek accents and breathings in el uppercasing ([#1009](https://github.com/lucid-softworks/lumen/pull/1009))
+- *(intl)* use Japanese unit list patterns ([#1006](https://github.com/lucid-softworks/lumen/pull/1006))
+- *(engine)* call the groupBy callback while iterating ([#1005](https://github.com/lucid-softworks/lumen/pull/1005))
+- *(engine)* use the iterator of an array when spreading arguments ([#1004](https://github.com/lucid-softworks/lumen/pull/1004))
+- *(engine)* keep the arguments object in compiled generators ([#1003](https://github.com/lucid-softworks/lumen/pull/1003))
+- *(engine)* run the deleteProperty trap for delete inside with ([#1002](https://github.com/lucid-softworks/lumen/pull/1002))
+- *(engine)* convert arrays that contain themselves to strings ([#1001](https://github.com/lucid-softworks/lumen/pull/1001))
+- *(runtime)* settle Atomics.waitAsync from the event loop ([#773](https://github.com/lucid-softworks/lumen/pull/773))
+
+### Performance
+
+- *(engine)* avoid allocating in Math.max ([#898](https://github.com/lucid-softworks/lumen/pull/898))
+
 ## [0.1.12](https://github.com/lucid-softworks/lumen/compare/v0.1.11...v0.1.12) - 2026-12-23
 
 ### Added
